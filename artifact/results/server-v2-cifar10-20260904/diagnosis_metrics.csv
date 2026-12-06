@@ -1,0 +1,4 @@
+monitor,accuracy,macro_f1,n_test_events
+external-only,0.7841726618705036,0.7604166666666666,139
+internal-only,0.9784172661870504,0.9800931961948911,139
+combined-full,1.0,1.0,139

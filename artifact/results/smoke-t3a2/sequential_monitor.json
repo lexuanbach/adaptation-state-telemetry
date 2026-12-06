@@ -1,0 +1,10 @@
+{
+  "lambda_source": 0.6998306798934937,
+  "source_risk_upper": 0.23553910298388703,
+  "source_false_positive_upper": 0.1956955620370352,
+  "alpha_test_exceedance": 0.0125,
+  "tolerance": 0.05,
+  "calibration_looks": 6,
+  "threshold_tuning_examples": 100,
+  "bound_evaluation_examples": 100
+}

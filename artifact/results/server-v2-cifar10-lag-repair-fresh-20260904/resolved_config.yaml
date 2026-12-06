@@ -1,0 +1,78 @@
+adapt_learning_rate: 0.00025
+backbone: resnet18
+batch_size: 128
+calibration_batches: 8
+cifar_source: huggingface-uoft
+cifar_test_limit: 10000
+cifar_train_limit: 50000
+data_dir: data
+dataset: cifar10
+development_seeds:
+- 30
+- 31
+- 32
+- 33
+- 34
+device: auto
+drop_margin: 0.15
+fault_batch: 24
+future_horizon: 5
+guard_threshold: 6.0
+incident_delay: 3
+learning_rate: 0.1
+methods:
+- source
+- tent
+- sar
+- rdumb
+name: cifar10-resnet18-lag-repair-fresh
+reset_period: 15
+sar_entropy_margin: 0.4
+sar_rho: 0.05
+scenarios:
+- benign_abrupt
+- benign_gradual
+- benign_recurring
+- lr_spike
+- state_corruption
+- contamination
+- collapse_push
+seed: 20260904
+seeds:
+- 30
+- 31
+- 32
+- 33
+- 34
+- 35
+- 36
+- 37
+- 38
+- 39
+- 40
+- 41
+- 42
+- 43
+- 44
+sequential_monitor:
+  alpha_source: 0.025
+  alpha_test: 0.025
+  calibration_interval: 10
+  enabled: true
+  tolerance: 0.05
+source_calibration_examples: 1000
+stream_batches: 60
+test_seeds:
+- 35
+- 36
+- 37
+- 38
+- 39
+- 40
+- 41
+- 42
+- 43
+- 44
+train_augmentation: true
+train_batch_size: 256
+train_epochs: 40

@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "seed": 20260905,
+  "sources": [
+    {
+      "dataset": "cifar10",
+      "traces": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904/all_traces.csv",
+      "sha256": "8064f5067e7deeb09327fb031d89183e14c0dafc955cf9ff14c26935b3be81e8"
+    },
+    {
+      "dataset": "cifar100",
+      "traces": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar100-20260904/all_traces.csv",
+      "sha256": "2f13803f29f0db29eed04199c87ce6407510ee0986d9912316647a382b9013d9"
+    }
+  ],
+  "executed_analysis_sha256": "c14019ddeb28d26504af37ecda6ce19345420817f7405d8c5b4c8e54e10c06cc"
+}

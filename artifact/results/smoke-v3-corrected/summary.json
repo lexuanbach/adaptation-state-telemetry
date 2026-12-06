@@ -1,0 +1,61 @@
+{
+  "status": "complete",
+  "study": "digits-smoke",
+  "dataset": "digits",
+  "config_hash": "135b98ed22a66e69ef1fbe5505713387fbb3f06f95cc7e1b1069af4d7765e438",
+  "source_accuracy": 0.9570747217806042,
+  "source_model_sha256": "6d8a745b23ce044a5ebdd4857ccc1a6137c87b31b8d9fb6263219f22dbf20428",
+  "runs": 140,
+  "trace_rows": 3360,
+  "incident_rows": 226,
+  "best_monitor": {
+    "monitor": "combined-full",
+    "event_auprc": 0.3305028735632184,
+    "event_auroc": 0.7173913043478262,
+    "event_f1": 0.2222222222222222,
+    "window_auprc": 0.3801766602959434,
+    "window_brier": 0.17395221859228277,
+    "window_ece": 0.30442219003477633,
+    "threshold_at_development_budget": 0.912590747964675,
+    "median_lead_batches": 0.0,
+    "detected_event_recall": 0.2,
+    "false_alarms_per_10000": 81.8452380952381,
+    "probe_overhead_percent": 6.078856909593255,
+    "n_batches": 1344,
+    "n_positive": 110
+  },
+  "policy_metrics": [
+    {
+      "method": "guarded",
+      "mean_accuracy": 0.8645089285714286,
+      "worst_batch_accuracy": 0.5,
+      "incident_batches": 49,
+      "actions": 188,
+      "mean_update_ratio": 0.0004246496380888164
+    },
+    {
+      "method": "rdumb",
+      "mean_accuracy": 0.8672061011904761,
+      "worst_batch_accuracy": 0.5,
+      "incident_batches": 47,
+      "actions": 70,
+      "mean_update_ratio": 0.0007094752640980351
+    },
+    {
+      "method": "source",
+      "mean_accuracy": 0.8212611607142857,
+      "worst_batch_accuracy": 0.03125,
+      "incident_batches": 80,
+      "actions": 0,
+      "mean_update_ratio": 0.0
+    },
+    {
+      "method": "tent",
+      "mean_accuracy": 0.8611793154761904,
+      "worst_batch_accuracy": 0.5,
+      "incident_batches": 50,
+      "actions": 0,
+      "mean_update_ratio": 0.001360728986713054
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "dataset": "cifar100",
+  "backbone": "resnet18",
+  "device": "cuda",
+  "repeats": 30,
+  "stream_batches_per_repeat": 60,
+  "sampling_interval": 10,
+  "profile": {
+    "adaptation_ms_per_batch": 60.03470693346268,
+    "external_features_ms_per_batch": 1.9349175515041377,
+    "representation_drift_ms_per_batch": 0.07067493376477312,
+    "participation_ratio_ms_per_batch": 0.12351003242656589,
+    "detector_score_ms_per_batch": 0.45440086687449366,
+    "internal_observations": 6,
+    "participation_covariance_workspace_bytes": 1048576,
+    "persistent_telemetry_tensor_bytes": 32
+  },
+  "logical_payload_bytes_per_batch": {
+    "external": 48.0,
+    "restricted_full": 64.0,
+    "restricted_s10_mean": 49.6
+  },
+  "base_median_ms_per_batch": 59.85685044167137,
+  "base_interval_ms_per_batch": [
+    59.703628104774296,
+    75.8676112023871
+  ],
+  "external_median_ms_per_batch": 62.09733566647628,
+  "external_interval_ms_per_batch": [
+    61.653458215805585,
+    77.12142222918676
+  ],
+  "restricted_s10_median_ms_per_batch": 62.2693074166212,
+  "restricted_s10_interval_ms_per_batch": [
+    61.92770629501562,
+    79.57747219650628
+  ],
+  "restricted_full_median_ms_per_batch": 63.58601607498713,
+  "restricted_full_interval_ms_per_batch": [
+    62.2568827032228,
+    89.21880162523544
+  ],
+  "restricted_s10_marginal_median_ms_per_batch": 0.11974901669115448,
+  "restricted_s10_marginal_interval_ms_per_batch": [
+    -10.32360411783884,
+    10.832857706397284
+  ],
+  "restricted_s10_marginal_median_percent": 0.19300606443813423,
+  "restricted_s10_marginal_interval_percent": [
+    -14.016946852127532,
+    17.535810058074045
+  ],
+  "restricted_full_marginal_median_ms_per_batch": 0.6238233249556894,
+  "restricted_full_marginal_interval_ms_per_batch": [
+    -8.276841693635408,
+    23.544568981402932
+  ],
+  "restricted_full_marginal_median_percent": 1.007462320662286,
+  "restricted_full_marginal_interval_percent": [
+    -10.913010037408476,
+    38.01973045489887
+  ],
+  "marginal_sampled10_gate_at_most_5_percent": true
+}

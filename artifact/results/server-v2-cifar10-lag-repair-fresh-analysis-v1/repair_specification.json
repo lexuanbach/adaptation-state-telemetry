@@ -1,0 +1,40 @@
+{
+  "method": "lag-aware externally corroborated persistent benign-tail fusion",
+  "features": [
+    "update_ratio",
+    "gradient_norm",
+    "weight_norm",
+    "representation_drift",
+    "activation_participation_ratio",
+    "optimizer_state_norm"
+  ],
+  "benign_reference_rows": 3600,
+  "empirical_cdf_tail_threshold": 0.9997222222222222,
+  "causal_consecutive_observations": 2,
+  "corroboration": "geometric mean of persistent benign-tail alarm and causal external-history maximum",
+  "outcome_tuned_hyperparameters": 0,
+  "external_history_observations": 6,
+  "external_history_rule": "causal rolling maximum within run",
+  "evidence_status": "fresh-replication",
+  "development_seeds": [
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "evaluation_seeds": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "fusion": "maximum(supervised combined probability, geometric mean of persistent benign-tail alarm and the causal six-observation external-risk maximum)",
+  "selection_rule": "fixed from benign development sample count"
+}

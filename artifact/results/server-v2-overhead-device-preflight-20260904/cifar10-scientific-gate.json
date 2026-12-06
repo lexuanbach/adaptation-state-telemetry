@@ -1,0 +1,7 @@
+{
+  "status": "fail",
+  "failures": [
+    "base overhead integrity/scientific verifier failed"
+  ],
+  "base_verifier_stdout": "{\n  \"status\": \"fail\",\n  \"failures\": [\n    \"registered scientific overhead gate failed\"\n  ]\n}"
+}

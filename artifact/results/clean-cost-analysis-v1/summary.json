@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "random_seed": 20260904,
+  "bootstrap_draws": 10000,
+  "resampling_unit": "paired repeat",
+  "sources": [
+    {
+      "path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/clean-cost-cifar10-gx10-v1",
+      "paired_repeats_sha256": "a9a9c1090f4f8ae8bd35cdf64fce4b9141ccba74eb895c94db4c0689429c841d",
+      "summary_sha256": "1bc7c015f87de93b7bb43b01f206bae137c49d36cfe1716aaf2ced45f2d701e7"
+    },
+    {
+      "path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/clean-cost-cifar100-gx10-v1",
+      "paired_repeats_sha256": "2dde05ee02a3214ba4e94fc25ed8fb5f89085d7d8e66d56c0b70e872deff028a",
+      "summary_sha256": "4c3bb7a1dca3eb98dbfd69dabc54580e4c5400d50c2158b17a5549b000b31318"
+    }
+  ],
+  "executed_analysis_sha256": "329e53d436ceda5ce491a07cda5393994a848ef435b8a9c8b2c0902550df1b92"
+}

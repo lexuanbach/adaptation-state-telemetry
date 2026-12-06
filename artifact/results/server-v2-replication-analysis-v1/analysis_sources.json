@@ -1,0 +1,22 @@
+[
+  {
+    "label": "cifar10",
+    "config_path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/configs/server_v2_cifar10.yaml",
+    "config_file_sha256": "ca7928de2857f298e74567fad22c0e53e0be9c6e4b93f2b56547b782ad9317aa",
+    "canonical_config_hash": "68e27eedc42a28494e20234e50a1e96a502b36ff7834b660512010895cd0afb6",
+    "trace_path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904/all_traces.csv",
+    "trace_sha256": "8064f5067e7deeb09327fb031d89183e14c0dafc955cf9ff14c26935b3be81e8",
+    "analysis_path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904",
+    "detector_metrics_sha256": "aac1042c8acf0075d62ca655189e14e96953fdbb2fe78c3d2baa97d6ff308e54"
+  },
+  {
+    "label": "cifar100",
+    "config_path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/configs/server_v2_cifar100.yaml",
+    "config_file_sha256": "febacd116426cf718f264fc9a708f9b3c90ef3f1972e6175e678f2381a4c391a",
+    "canonical_config_hash": "6ccd3cde24d13a60d8ebe12f7ebbd33f22954f63b90da320789f1965bc4eb6c0",
+    "trace_path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar100-20260904/all_traces.csv",
+    "trace_sha256": "2f13803f29f0db29eed04199c87ce6407510ee0986d9912316647a382b9013d9",
+    "analysis_path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar100-20260904",
+    "detector_metrics_sha256": "1f80fc2fec9d014b10e4231ae86dc926efe0dfd4b79b402893e99c07fb3a42e2"
+  }
+]

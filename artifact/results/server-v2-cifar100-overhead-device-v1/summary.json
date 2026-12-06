@@ -1,0 +1,39 @@
+{
+  "dataset": "cifar100",
+  "backbone": "resnet18",
+  "method": "tent",
+  "repeats": 8,
+  "stream_batches_per_repeat": 60,
+  "median_external_overhead_percent": 1.543460818042436,
+  "external_overhead_ci_percent": [
+    -2.828699666915527,
+    10.659118603476296
+  ],
+  "median_overhead_percent": 8.460415638132016,
+  "overhead_ci_percent": [
+    -5.139435635139831,
+    23.232011321830942
+  ],
+  "median_sampled10_overhead_percent": 6.487634816873609,
+  "sampled10_overhead_ci_percent": [
+    -2.6394596643652357,
+    20.611257365591378
+  ],
+  "median_peak_memory_delta_bytes": 515072,
+  "median_external_peak_memory_delta_bytes": 2560,
+  "median_sampled10_peak_memory_delta_bytes": 515072,
+  "external_payload_bytes_per_batch": 48,
+  "telemetry_payload_bytes_per_batch": 96,
+  "sampled10_new_payload_bytes_per_batch_mean": 52.8,
+  "sampling_interval": 10,
+  "detector_inference": "deterministic scalar logistic score included in external and full paths",
+  "excluded": "remote export and tabular serialization",
+  "scientific_gate": {
+    "sampled10_median_at_most_5_percent": false,
+    "sampled10_empirical_upper_at_most_10_percent": false,
+    "pass": false
+  },
+  "execution_architecture": "device-resident telemetry and scalar detector score",
+  "request_path_host_transfers": 0,
+  "export_policy": "remote export and tabular serialization remain off the timed request path"
+}

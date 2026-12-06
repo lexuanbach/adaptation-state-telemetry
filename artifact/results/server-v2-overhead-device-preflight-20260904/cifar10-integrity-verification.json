@@ -1,0 +1,5 @@
+{
+  "status": "pass",
+  "failures": [],
+  "base_verifier_stdout": "{\n  \"status\": \"pass\",\n  \"failures\": []\n}"
+}

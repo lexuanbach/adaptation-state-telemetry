@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "analysis_type": "post-review exploratory sensitivity",
+  "random_seed": 20260904,
+  "position_draws": 5,
+  "cluster_bootstrap_draws": 2000,
+  "sources": [
+    {
+      "dataset": "cifar10",
+      "study": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904",
+      "traces_sha256": "8064f5067e7deeb09327fb031d89183e14c0dafc955cf9ff14c26935b3be81e8",
+      "predictions_sha256": "54dd68809f6ef7137ba23616d19bd34ea9942905393743253f0021ec87818452"
+    },
+    {
+      "dataset": "cifar100",
+      "study": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar100-20260904",
+      "traces_sha256": "2f13803f29f0db29eed04199c87ce6407510ee0986d9912316647a382b9013d9",
+      "predictions_sha256": "4eefcaf3d59e912437efbc1bff6c62e4df2b73909b478631355d382cb2261883"
+    }
+  ],
+  "executed_analysis_sha256": "7cdbde77ecc643568884cfdc582876d38e2bc2f433ec72422de8f2d3ed62391d"
+}

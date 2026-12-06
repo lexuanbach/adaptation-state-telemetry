@@ -1,0 +1,94 @@
+{
+  "status": "complete",
+  "analysis_only": true,
+  "config_hash": "27bf7f14629954a4ef13f0046657b57d38ced725771ad0a9455e1df0fe843e3d",
+  "trace_sha256": "7788e7fd2c63f8f5e636398e78cde3c58c76d0be123db07f7e6e70cb5df47fc4",
+  "runs": 140,
+  "trace_rows": 8400,
+  "incident_rows": 640,
+  "best_monitor": {
+    "monitor": "internal-only",
+    "event_auprc": 0.9879461005386929,
+    "event_auroc": 0.9897828863346104,
+    "event_f1": 0.25806451612903225,
+    "window_auprc": 0.4790534278598488,
+    "window_brier": 0.1763918189993073,
+    "window_ece": 0.2978434578465001,
+    "threshold_at_development_budget": 0.9217468366037728,
+    "median_lead_batches": 3.5,
+    "detected_event_recall": 0.14814814814814814,
+    "false_alarms_per_10000": 8.035355564483728,
+    "rank_probe_overhead_percent": 28.379827875649354,
+    "rank_sampling_interval": 1,
+    "n_batches": 3360,
+    "n_positive": 389,
+    "n_events": 56,
+    "n_incident_events": 27,
+    "event_auprc_ci_low": 0.9669397759103643,
+    "event_auprc_ci_high": 1.0,
+    "event_auroc_ci_low": 0.9648383025085034,
+    "event_auroc_ci_high": 1.0
+  },
+  "policy_metrics": [
+    {
+      "method": "guarded",
+      "mean_accuracy": 0.41314732142857147,
+      "worst_window_accuracy": 0.21142857142857144,
+      "cumulative_regret": 0.1921875,
+      "incident_batches": 144,
+      "actions": 404,
+      "false_actions": 366,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "rdumb",
+      "mean_accuracy": 0.4108668154761905,
+      "worst_window_accuracy": 0.20991071428571428,
+      "cumulative_regret": 0.32901785714285714,
+      "incident_batches": 167,
+      "actions": 105,
+      "false_actions": 101,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "source",
+      "mean_accuracy": 0.19164434523809526,
+      "worst_window_accuracy": 0.08446428571428571,
+      "cumulative_regret": 13.482366071428572,
+      "incident_batches": 69,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "tent",
+      "mean_accuracy": 0.3878199404761905,
+      "worst_window_accuracy": 0.19808035714285713,
+      "cumulative_regret": 1.7118303571428573,
+      "incident_batches": 260,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    }
+  ],
+  "diagnosis_metrics": [
+    {
+      "monitor": "external-only",
+      "accuracy": 0.5925925925925926,
+      "macro_f1": 0.5642857142857143,
+      "n_test_events": 27
+    },
+    {
+      "monitor": "internal-only",
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "n_test_events": 27
+    },
+    {
+      "monitor": "combined-full",
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "n_test_events": 27
+    }
+  ]
+}

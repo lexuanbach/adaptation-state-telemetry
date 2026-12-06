@@ -1,0 +1,18 @@
+{
+  "extension": "results/server-v3-cifar100-sota-20260905",
+  "extension_config": "configs/server_v3_cifar100_sota.yaml",
+  "registered": "results/server-v2-cifar100-20260904",
+  "registered_config": "configs/server_v2_cifar100.yaml",
+  "draws": 2000,
+  "added_methods": [
+    "cotta",
+    "eata",
+    "t3a"
+  ],
+  "registered_methods": [
+    "rdumb",
+    "sar",
+    "source",
+    "tent"
+  ]
+}

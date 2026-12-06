@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "study": "cifar10-resnet18-sota-baselines",
+  "dataset": "cifar10",
+  "config_hash": "cccfeb4c27296a9f5f1c5130a3027b5700cc22f9727011f9616113145b3edc10",
+  "core_sha256": "363700b5bd50479d75de86ceaba9287666c446001e9333d529c4a3a4252a7c60",
+  "source_accuracy": 0.9334,
+  "source_model_sha256": "3a6a0860a979861052e8c8034394b09ec2a855ef9c153acd03eb67537268fadc",
+  "runs": 315,
+  "trace_rows": 18900,
+  "incident_rows": 2140,
+  "best_monitor": {
+    "monitor": "combined-full",
+    "event_auprc": 0.9105412972030635,
+    "event_auroc": 0.9068242681688059,
+    "event_f1": 0.4878048780487805,
+    "window_auprc": 0.6637621436100666,
+    "window_brier": 0.15734025109421357,
+    "window_ece": 0.22724961027521143,
+    "threshold_at_development_budget": 0.6666337426439739,
+    "median_lead_batches": 3.0,
+    "detected_event_recall": 0.33613445378151263,
+    "false_alarms_per_10000": 122.94611053659658,
+    "rank_probe_overhead_percent": 0.4661311555344909,
+    "rank_sampling_interval": 1,
+    "full_telemetry_overhead_percent": 4.465017857128356,
+    "sequential_monitor_overhead_percent": 0.0,
+    "telemetry_bytes_per_batch": 96.0,
+    "n_batches": 12600,
+    "n_positive": 2207,
+    "n_events": 210,
+    "n_incident_events": 119,
+    "event_auprc_ci_low": 0.8442979297439821,
+    "event_auprc_ci_high": 0.9571244592897604,
+    "event_auroc_ci_low": 0.8535424139639852,
+    "event_auroc_ci_high": 0.9489920217454181
+  },
+  "policy_metrics": [
+    {
+      "method": "cotta",
+      "mean_accuracy": 0.4798549107142857,
+      "worst_window_accuracy": 0.24305059523809522,
+      "cumulative_regret": 0.7506696428571429,
+      "incident_batches": 937,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "eata",
+      "mean_accuracy": 0.48081473214285714,
+      "worst_window_accuracy": 0.24366071428571429,
+      "cumulative_regret": 0.6930803571428571,
+      "incident_batches": 934,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "t3a",
+      "mean_accuracy": 0.251233878968254,
+      "worst_window_accuracy": 0.08800595238095238,
+      "cumulative_regret": 14.467931547619047,
+      "incident_batches": 269,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    }
+  ]
+}

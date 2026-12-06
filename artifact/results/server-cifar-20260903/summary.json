@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "study": "cifar10-primary",
+  "dataset": "cifar10",
+  "config_hash": "69c8e52e8bc665c2513df5fa613eb04706fbe4071d042cb8e825294243a641cb",
+  "source_accuracy": 0.6979,
+  "source_model_sha256": "316b1ff925e3ab82f4ac25e13fbf49e76b44780a79237ac66ca4b8f5f3991859",
+  "runs": 100,
+  "trace_rows": 6000,
+  "incident_rows": 710,
+  "best_monitor": {
+    "monitor": "external-only",
+    "event_auprc": 0.9949596774193548,
+    "event_auroc": 0.9910394265232976,
+    "event_f1": 0.8928571428571429,
+    "window_auprc": 0.4001028433939082,
+    "window_brier": 0.20850036888663132,
+    "window_ece": 0.2645955308157808,
+    "threshold_at_development_budget": 0.771604745084563,
+    "median_lead_batches": 27.5,
+    "false_alarms_per_10000": 133.33333333333334,
+    "probe_overhead_percent": 0.0,
+    "n_batches": 2400,
+    "n_positive": 451
+  },
+  "policy_metrics": [
+    {
+      "method": "guarded",
+      "mean_accuracy": 0.4268854166666667,
+      "worst_batch_accuracy": 0.1484375,
+      "incident_batches": 144,
+      "actions": 210,
+      "mean_update_ratio": 3.6928737116189345e-05
+    },
+    {
+      "method": "rdumb",
+      "mean_accuracy": 0.42377604166666666,
+      "worst_batch_accuracy": 0.1328125,
+      "incident_batches": 167,
+      "actions": 75,
+      "mean_update_ratio": 8.392060274263713e-05
+    },
+    {
+      "method": "source",
+      "mean_accuracy": 0.18992708333333333,
+      "worst_batch_accuracy": 0.046875,
+      "incident_batches": 139,
+      "actions": 0,
+      "mean_update_ratio": 0.0
+    },
+    {
+      "method": "tent",
+      "mean_accuracy": 0.3913125,
+      "worst_batch_accuracy": 0.0859375,
+      "incident_batches": 260,
+      "actions": 0,
+      "mean_update_ratio": 0.00013773200645634157
+    }
+  ]
+}

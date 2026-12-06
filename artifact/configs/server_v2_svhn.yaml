@@ -1,0 +1,38 @@
+name: svhn-resnet18-replication
+dataset: svhn
+backbone: resnet18
+data_dir: data
+device: auto
+seed: 20260904
+train_epochs: 30
+train_batch_size: 256
+train_augmentation: false
+batch_size: 128
+learning_rate: 0.1
+adapt_learning_rate: 0.00025
+stream_batches: 60
+fault_batch: 24
+incident_delay: 3
+drop_margin: 0.15
+future_horizon: 5
+calibration_batches: 8
+source_calibration_examples: 1000
+reset_period: 15
+guard_threshold: 6.0
+sar_entropy_margin: 0.4
+sar_rho: 0.05
+sequential_monitor:
+  enabled: true
+  alpha_source: 0.025
+  alpha_test: 0.025
+  tolerance: 0.05
+  calibration_interval: 10
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+development_seeds: [0, 1, 2, 3, 4]
+test_seeds: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+methods: [source, tent, sar, rdumb]
+scenarios: [benign_abrupt, benign_gradual, benign_recurring, lr_spike, state_corruption, contamination, collapse_push]
+train_limit: 73257
+test_limit: 26032
+# Unexecuted contingency configuration retained for protocol provenance.
+# No manuscript result is attributed to this file.

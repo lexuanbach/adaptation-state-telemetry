@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "python": "3.12.3",
+  "torch": "2.12.0+cu130",
+  "platform": "Linux-6.17.0-1026-nvidia-aarch64-with-glibc2.39",
+  "machine": "aarch64",
+  "device": "cuda",
+  "config_sha256": "febacd116426cf718f264fc9a708f9b3c90ef3f1972e6175e678f2381a4c391a",
+  "checkpoint_sha256": "61831d7eceb6cbd9cf4287d018ff9f18fb19603df965a8b976a13dbf8b1901d7",
+  "executed_benchmark_sha256": "94331f136605cb64fae86a3220604eb56a97775f036cb8fd7d20f9f61ab4c8d0"
+}

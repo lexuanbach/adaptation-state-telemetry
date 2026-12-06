@@ -1,0 +1,44 @@
+name: cifar10-resnet18-output-baseline-replay
+dataset: cifar10
+cifar_source: huggingface-uoft
+backbone: resnet18
+data_dir: data
+device: auto
+seed: 20260904
+train_epochs: 40
+train_batch_size: 256
+train_augmentation: true
+batch_size: 128
+learning_rate: 0.1
+adapt_learning_rate: 0.00025
+stream_batches: 60
+fault_batch: 24
+incident_delay: 3
+drop_margin: 0.15
+future_horizon: 5
+calibration_batches: 8
+source_calibration_examples: 1000
+reset_period: 15
+guard_threshold: 6.0
+sar_entropy_margin: 0.4
+sar_rho: 0.05
+source_checkpoint: results/server-v2-cifar10-20260904/source_model.pt
+source_checkpoint_sha256: 3a6a0860a979861052e8c8034394b09ec2a855ef9c153acd03eb67537268fadc
+output_baselines:
+  enabled: true
+  atc_scores: [max_confidence, negative_entropy]
+  mano_norm_order: 4
+  mano_eta: 5.0
+sequential_monitor:
+  enabled: true
+  alpha_source: 0.025
+  alpha_test: 0.025
+  tolerance: 0.05
+  calibration_interval: 10
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+development_seeds: [0, 1, 2, 3, 4]
+test_seeds: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+methods: [source, tent, sar, rdumb]
+scenarios: [benign_abrupt, benign_gradual, benign_recurring, lr_spike, state_corruption, contamination, collapse_push]
+cifar_train_limit: 50000
+cifar_test_limit: 10000

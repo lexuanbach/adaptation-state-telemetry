@@ -1,0 +1,15 @@
+method,scenario,mean_accuracy,cumulative_regret,incident_batches,actions,false_actions,median_recovery_batches
+source,benign_abrupt,0.8125,0.125,0,0,0,
+source,benign_gradual,0.8540364583333334,0.121875,0,0,0,
+source,benign_recurring,0.8595052083333334,0.059375,0,0,0,
+source,collapse_push,0.661328125,0.046875,34,0,0,0.0
+source,contamination,0.7489583333333334,0.090625,51,0,0,0.0
+source,lr_spike,0.8595052083333334,0.06875,0,0,0,
+source,state_corruption,0.8595052083333334,0.021875,0,0,0,
+t3a,benign_abrupt,0.8096354166666666,0.19375,0,0,0,
+t3a,benign_gradual,0.8493489583333333,0.234375,0,0,0,
+t3a,benign_recurring,0.8471354166666668,0.35625,0,0,0,
+t3a,collapse_push,0.647265625,0.384375,39,0,0,0.0
+t3a,contamination,0.7385416666666667,0.340625,55,0,0,0.0
+t3a,lr_spike,0.8364583333333334,0.621875,0,0,0,
+t3a,state_corruption,0.5350260416666666,7.809375,60,0,0,

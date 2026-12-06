@@ -1,0 +1,110 @@
+{
+  "status": "complete",
+  "study": "digits-smoke-sota",
+  "dataset": "digits",
+  "config_hash": "c06228a42c5684b8002ded853480041b0182e3e3b022469c3d5e56cfd50aee40",
+  "core_sha256": "82d1a6bc825a6991a9f4cacd129c8dc1fc1a46db6ed23a433dab03536e6bb4a7",
+  "source_accuracy": 0.9538950715421304,
+  "source_model_sha256": "00b80b12d993208a0b61eddfe6ed7bbd02268ff13e4c7f79eb6ea25c4794a13f",
+  "runs": 245,
+  "trace_rows": 5880,
+  "incident_rows": 573,
+  "best_monitor": {
+    "monitor": "combined-minimal-s10",
+    "event_auprc": 0.9741226515420063,
+    "event_auroc": 0.9687048627828599,
+    "event_f1": 0.45,
+    "window_auprc": 0.582247982553945,
+    "window_brier": 0.15789931739656274,
+    "window_ece": 0.2360020581870246,
+    "threshold_at_development_budget": 0.9281527338133719,
+    "median_lead_batches": 2.0,
+    "detected_event_recall": 0.2903225806451613,
+    "false_alarms_per_10000": 270.0,
+    "rank_probe_overhead_percent": 0.28775030377051636,
+    "rank_sampling_interval": 10,
+    "full_telemetry_overhead_percent": 20.821382288142377,
+    "sequential_monitor_overhead_percent": 0.0,
+    "telemetry_bytes_per_batch": 96.0,
+    "n_batches": 2352,
+    "n_positive": 319,
+    "n_events": 98,
+    "n_incident_events": 31,
+    "event_auprc_ci_low": 0.8790750915750914,
+    "event_auprc_ci_high": 1.0,
+    "event_auroc_ci_low": 0.87012987012987,
+    "event_auroc_ci_high": 1.0
+  },
+  "policy_metrics": [
+    {
+      "method": "cotta",
+      "mean_accuracy": 0.8475632440476191,
+      "worst_window_accuracy": 0.7463392857142856,
+      "cumulative_regret": 0.5004464285714286,
+      "incident_batches": 58,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "eata",
+      "mean_accuracy": 0.8503348214285714,
+      "worst_window_accuracy": 0.7515178571428572,
+      "cumulative_regret": 0.43392857142857144,
+      "incident_batches": 57,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "rdumb",
+      "mean_accuracy": 0.859188988095238,
+      "worst_window_accuracy": 0.763125,
+      "cumulative_regret": 0.22142857142857142,
+      "incident_batches": 49,
+      "actions": 70,
+      "false_actions": 63,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "sar",
+      "mean_accuracy": 0.8495349702380952,
+      "worst_window_accuracy": 0.7511607142857143,
+      "cumulative_regret": 0.453125,
+      "incident_batches": 57,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "source",
+      "mean_accuracy": 0.8079055059523809,
+      "worst_window_accuracy": 0.6408928571428572,
+      "cumulative_regret": 1.4522321428571427,
+      "incident_batches": 85,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "t3a",
+      "mean_accuracy": 0.7166666666666667,
+      "worst_window_accuracy": 0.46053571428571427,
+      "cumulative_regret": 3.6419642857142858,
+      "incident_batches": 211,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "tent",
+      "mean_accuracy": 0.8506138392857143,
+      "worst_window_accuracy": 0.7521428571428571,
+      "cumulative_regret": 0.42723214285714284,
+      "incident_batches": 56,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    }
+  ]
+}

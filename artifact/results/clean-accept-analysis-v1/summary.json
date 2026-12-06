@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "analysis_type": "registered supplemental clean-accept analysis",
+  "random_seed": 20260904,
+  "position_draws": 5,
+  "bootstrap_draws": 2000,
+  "restricted_internal_features": [
+    "representation_drift",
+    "activation_participation_ratio"
+  ],
+  "sources": [
+    {
+      "dataset": "cifar10",
+      "path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904",
+      "trace_sha256": "8064f5067e7deeb09327fb031d89183e14c0dafc955cf9ff14c26935b3be81e8"
+    },
+    {
+      "dataset": "cifar100",
+      "path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar100-20260904",
+      "trace_sha256": "2f13803f29f0db29eed04199c87ce6407510ee0986d9912316647a382b9013d9"
+    },
+    {
+      "dataset": "cifar10-seeds-5-14",
+      "path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904",
+      "trace_sha256": "8064f5067e7deeb09327fb031d89183e14c0dafc955cf9ff14c26935b3be81e8"
+    },
+    {
+      "dataset": "cifar10-seeds-20-29",
+      "path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-repair-fresh-20260904",
+      "trace_sha256": "65931201d937f2e2eb846980d6aa0ee659e7bc4b5e82abe75f62ae234c2251d7"
+    },
+    {
+      "dataset": "cifar10-seeds-35-44",
+      "path": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-lag-repair-fresh-20260904",
+      "trace_sha256": "667e6f41085b2ba6b0eea3d4e4ebff634838480a624e90093540c3a6fe1c6f9c"
+    }
+  ],
+  "executed_analysis_sha256": "291ed26c6add5bb68bbe045b863a63ff6b1721eab61e1abe5064acb7c4fb9c44"
+}

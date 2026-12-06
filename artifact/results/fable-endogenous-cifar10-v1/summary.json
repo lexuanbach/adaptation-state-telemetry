@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "config_hash": "84929416d02f0583c7fc1f92cbf291eae75ee2faf3edb89ac89f3963eb4cc42f",
+  "checkpoint": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904/source_model.pt",
+  "checkpoint_sha256": "3a6a0860a979861052e8c8034394b09ec2a855ef9c153acd03eb67537268fadc",
+  "trace_sha256": "b84c36c69ed82f204980ad70a44ec74a2bd4ee02d82582904c3e4b3e334a44d0",
+  "executed_runner_sha256": "e26640aae05b7df88adb986b5b20dc3dbc6bbcf13286986f16e87e616907a208",
+  "device": "mps",
+  "torch": "2.12.0",
+  "runs": 80,
+  "rows": 9600,
+  "incident_streams": 40
+}

@@ -1,0 +1,3 @@
+method,mean_accuracy,worst_window_accuracy,cumulative_regret,incident_batches,actions,false_actions,median_recovery_batches
+source,0.8079055059523809,0.6408928571428572,0.07633928571428572,85,0,0,0.0
+t3a,0.7519159226190476,0.5516071428571429,1.4200892857142857,154,0,0,0.0

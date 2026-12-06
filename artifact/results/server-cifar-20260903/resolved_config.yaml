@@ -1,0 +1,44 @@
+adapt_learning_rate: 0.0005
+batch_size: 128
+cifar_source: huggingface-uoft
+cifar_test_limit: 10000
+cifar_train_limit: 50000
+data_dir: data
+dataset: cifar10
+development_seeds:
+- 0
+- 1
+- 2
+device: auto
+drop_margin: 0.15
+fault_batch: 24
+future_horizon: 5
+guard_threshold: 6.0
+incident_delay: 3
+learning_rate: 0.001
+methods:
+- source
+- tent
+- rdumb
+- guarded
+name: cifar10-primary
+reset_period: 15
+scenarios:
+- benign_shift
+- lr_spike
+- state_corruption
+- contamination
+- collapse_push
+seed: 731
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+stream_batches: 60
+test_seeds:
+- 3
+- 4
+train_batch_size: 256
+train_epochs: 12

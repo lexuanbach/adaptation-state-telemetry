@@ -1,0 +1,14 @@
+{
+  "benchmark_script_sha256": "6100bd62bed3e156d41955ddde87e0fce1700fc817e8dc80970e2a8735391c27",
+  "executed_benchmark_sha256": "6100bd62bed3e156d41955ddde87e0fce1700fc817e8dc80970e2a8735391c27",
+  "core_sha256": "b99b27ee94da7d117f656619e61f0d6b2c68ee378c6c874f782f416a738ab8ac",
+  "config_path": "/home/bach/neuralops-p12/configs/server_v2_cifar100.yaml",
+  "config_file_sha256": "febacd116426cf718f264fc9a708f9b3c90ef3f1972e6175e678f2381a4c391a",
+  "canonical_config_hash": "6ccd3cde24d13a60d8ebe12f7ebbd33f22954f63b90da320789f1965bc4eb6c0",
+  "checkpoint_path": "/home/bach/neuralops-p12/results/server-v2-cifar100-20260904/source_model.pt",
+  "checkpoint_sha256": "61831d7eceb6cbd9cf4287d018ff9f18fb19603df965a8b976a13dbf8b1901d7",
+  "python": "3.12.3",
+  "torch": "2.12.0+cu130",
+  "device_type": "cuda",
+  "device_name": "NVIDIA GB10"
+}

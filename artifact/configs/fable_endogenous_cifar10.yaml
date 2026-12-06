@@ -1,0 +1,29 @@
+name: fable-response-endogenous-cifar10
+dataset: cifar10
+cifar_source: huggingface-uoft
+backbone: resnet18
+data_dir: data
+device: mps
+seed: 20260904
+cifar_train_limit: 50000
+cifar_test_limit: 10000
+source_checkpoint: results/server-v2-cifar10-20260904/source_model.pt
+batch_size: 32
+stream_batches: 120
+warmup_batches: 20
+shift_block_batches: 20
+majority_probability: 0.90
+reset_period: 20
+drop_margin: 0.15
+future_horizon: 5
+calibration_batches: 12
+seeds: [45, 46, 47, 48, 49, 50, 51, 52, 53, 54]
+development_seeds: [45, 46, 47, 48]
+test_seeds: [49, 50, 51, 52, 53, 54]
+scenarios: [balanced_long, cyclic_label_shift]
+methods:
+  - {name: tent-original-lr, learning_rate: 0.00025, reset: false}
+  - {name: tent-medium-lr, learning_rate: 0.0025, reset: false}
+  - {name: tent-high-lr, learning_rate: 0.01, reset: false}
+  - {name: periodic-reset-high-lr, learning_rate: 0.01, reset: true}
+

@@ -1,0 +1,36 @@
+{
+  "dataset": "cifar10",
+  "backbone": "resnet18",
+  "method": "tent",
+  "repeats": 8,
+  "stream_batches_per_repeat": 60,
+  "median_external_overhead_percent": 5.282896395595774,
+  "external_overhead_ci_percent": [
+    0.4199356839323735,
+    27.31797288804817
+  ],
+  "median_overhead_percent": 6.110821885981586,
+  "overhead_ci_percent": [
+    -12.026817909887429,
+    23.6031768988125
+  ],
+  "median_sampled10_overhead_percent": 6.147000559513657,
+  "sampled10_overhead_ci_percent": [
+    -6.365323053382183,
+    18.833126305558345
+  ],
+  "median_peak_memory_delta_bytes": 146432,
+  "median_external_peak_memory_delta_bytes": 2560,
+  "median_sampled10_peak_memory_delta_bytes": 87040,
+  "external_payload_bytes_per_batch": 48,
+  "telemetry_payload_bytes_per_batch": 96,
+  "sampled10_new_payload_bytes_per_batch_mean": 52.8,
+  "sampling_interval": 10,
+  "detector_inference": "deterministic scalar logistic score included in external and full paths",
+  "excluded": "remote export and tabular serialization",
+  "scientific_gate": {
+    "sampled10_median_at_most_5_percent": false,
+    "sampled10_empirical_upper_at_most_10_percent": false,
+    "pass": false
+  }
+}

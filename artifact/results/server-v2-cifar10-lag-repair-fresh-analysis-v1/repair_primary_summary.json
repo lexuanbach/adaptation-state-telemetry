@@ -1,0 +1,21 @@
+{
+  "two_family_mean_delta": 0.7208250515896559,
+  "two_family_mean_delta_ci_low": 0.5722720080148899,
+  "two_family_mean_delta_ci_high": 0.8332031284490271,
+  "bootstrap_draws": 2000,
+  "original_combined_event_auprc": 0.9794190123471852,
+  "repaired_combined_event_auprc": 0.9815946550699559,
+  "event_auprc_change": 0.00217564272277071,
+  "operating_threshold": 0.7789547075657117,
+  "original_false_alarms_per_10000": 21.348222349946628,
+  "repaired_false_alarms_per_10000": 21.348222349946628,
+  "false_alarm_increase_per_10000": 0.0,
+  "original_detected_event_recall": 0.42857142857142855,
+  "repaired_detected_event_recall": 0.4928571428571429,
+  "original_median_lead_batches": 3.0,
+  "repaired_median_lead_batches": 3.0,
+  "transfer_gate": true,
+  "nondegradation_gate": true,
+  "false_alarm_gate": true,
+  "all_primary_gates_pass": true
+}

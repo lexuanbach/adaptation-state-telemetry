@@ -1,0 +1,46 @@
+adapt_learning_rate: 0.003
+batch_size: 64
+calibration_batches: 6
+cifar_test_limit: 6000
+cifar_train_limit: 12000
+data_dir: data
+dataset: digits
+development_seeds:
+- 0
+- 1
+- 2
+device: auto
+drop_margin: 0.18
+fault_batch: 10
+future_horizon: 3
+guard_threshold: 5.0
+incident_delay: 2
+learning_rate: 0.001
+methods:
+- source
+- tent
+- rdumb
+- guarded
+name: digits-smoke
+reset_period: 8
+scenarios:
+- benign_abrupt
+- benign_gradual
+- benign_recurring
+- lr_spike
+- state_corruption
+- contamination
+- collapse_push
+seed: 731
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+stream_batches: 24
+test_seeds:
+- 3
+- 4
+train_batch_size: 128
+train_epochs: 8

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "study": "cifar100-resnet18-replication",
+  "dataset": "cifar100",
+  "config_hash": "6ccd3cde24d13a60d8ebe12f7ebbd33f22954f63b90da320789f1965bc4eb6c0",
+  "core_sha256": "b99b27ee94da7d117f656619e61f0d6b2c68ee378c6c874f782f416a738ab8ac",
+  "source_accuracy": 0.7479,
+  "source_model_sha256": "61831d7eceb6cbd9cf4287d018ff9f18fb19603df965a8b976a13dbf8b1901d7",
+  "runs": 420,
+  "trace_rows": 25200,
+  "incident_rows": 2543,
+  "best_monitor": {
+    "monitor": "combined-full",
+    "event_auprc": 0.7931551328552086,
+    "event_auroc": 0.841305250051878,
+    "event_f1": 0.5082872928176796,
+    "window_auprc": 0.5650522268198854,
+    "window_brier": 0.16501650769774318,
+    "window_ece": 0.2530371997560014,
+    "threshold_at_development_budget": 0.782308103886839,
+    "median_lead_batches": 3.0,
+    "detected_event_recall": 0.3770491803278688,
+    "false_alarms_per_10000": 73.147711184521,
+    "rank_probe_overhead_percent": 1.4316181789256142,
+    "rank_sampling_interval": 1,
+    "full_telemetry_overhead_percent": 52.04944892876655,
+    "sequential_monitor_overhead_percent": 0.0,
+    "telemetry_bytes_per_batch": 96.0,
+    "n_batches": 16800,
+    "n_positive": 2486,
+    "n_events": 280,
+    "n_incident_events": 122,
+    "event_auprc_ci_low": 0.7151349241807063,
+    "event_auprc_ci_high": 0.8526818407981529,
+    "event_auroc_ci_low": 0.7929689276221633,
+    "event_auroc_ci_high": 0.8829461790840034
+  },
+  "policy_metrics": [
+    {
+      "method": "rdumb",
+      "mean_accuracy": 0.29421999007936506,
+      "worst_window_accuracy": 0.09288690476190477,
+      "cumulative_regret": 0.48407738095238095,
+      "incident_batches": 376,
+      "actions": 315,
+      "false_actions": 300,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "sar",
+      "mean_accuracy": 0.2773201884920635,
+      "worst_window_accuracy": 0.0952529761904762,
+      "cumulative_regret": 1.4980654761904761,
+      "incident_batches": 680,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "source",
+      "mean_accuracy": 0.08305555555555555,
+      "worst_window_accuracy": 0.00587797619047619,
+      "cumulative_regret": 13.153943452380952,
+      "incident_batches": 800,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    },
+    {
+      "method": "tent",
+      "mean_accuracy": 0.2768266369047619,
+      "worst_window_accuracy": 0.09480654761904762,
+      "cumulative_regret": 1.5276785714285714,
+      "incident_batches": 687,
+      "actions": 0,
+      "false_actions": 0,
+      "median_recovery_batches": 0.0
+    }
+  ]
+}

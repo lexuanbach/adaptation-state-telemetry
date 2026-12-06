@@ -1,0 +1,40 @@
+name: digits-smoke-sota
+dataset: digits
+data_dir: data
+device: auto
+seed: 731
+train_epochs: 8
+train_batch_size: 128
+batch_size: 64
+learning_rate: 0.001
+adapt_learning_rate: 0.003
+stream_batches: 24
+fault_batch: 10
+incident_delay: 2
+drop_margin: 0.18
+future_horizon: 3
+calibration_batches: 6
+source_calibration_examples: 200
+reset_period: 8
+guard_threshold: 5.0
+sar_entropy_margin: 0.4
+sar_rho: 0.05
+sequential_monitor:
+  enabled: true
+  alpha_source: 0.025
+  alpha_test: 0.025
+  tolerance: 0.05
+  calibration_interval: 5
+seeds: [0, 1, 2, 3, 4]
+development_seeds: [0, 1, 2]
+test_seeds: [3, 4]
+methods: [source, t3a]
+scenarios: [benign_abrupt, benign_gradual, benign_recurring, lr_spike, state_corruption, contamination, collapse_push]
+cotta_teacher_momentum: 0.999
+cotta_restore_probability: 0.01
+cotta_augmentations: 2
+eata_entropy_margin: 0.4
+eata_redundancy_threshold: 0.98
+eata_fisher_weight: 2000.0
+adapt_prototype_rate: 0.05
+t3a_confidence: 0.5

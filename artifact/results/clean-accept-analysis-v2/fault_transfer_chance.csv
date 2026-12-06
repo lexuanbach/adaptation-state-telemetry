@@ -1,0 +1,9 @@
+dataset,held_out_fault,chance_auprc,events,positive_events
+cifar10,lr_spike,0.1875,160,30
+cifar10,state_corruption,0.1875,160,30
+cifar10,contamination,0.25,160,40
+cifar10,collapse_push,0.24375,160,39
+cifar100,lr_spike,0.0875,160,14
+cifar100,state_corruption,0.1875,160,30
+cifar100,contamination,0.25,160,40
+cifar100,collapse_push,0.2375,160,38

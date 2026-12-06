@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "config_hash": "9bd2a4d1d0556a9a2b30a23fe0a84a9b6d5a5c032e798890eaffb2f4e88aed6f",
+  "checkpoint": "/home/bach/neuralops-p12/results/server-v2-cifar10-20260904/source_model.pt",
+  "checkpoint_sha256": "3a6a0860a979861052e8c8034394b09ec2a855ef9c153acd03eb67537268fadc",
+  "trace_sha256": "c8c9aceeeb4a832f02f6a22b55d9d6f3eee4c50bce7d14267b1f58334d561c0e",
+  "executed_runner_sha256": "34b2ca3af6ecbc6e32e00fc125877b89959143b74cc8c11f57df355245d89d0c",
+  "device": "cuda",
+  "torch": "2.12.0+cu130",
+  "runs": 100,
+  "rows": 12000,
+  "incident_streams": 50
+}

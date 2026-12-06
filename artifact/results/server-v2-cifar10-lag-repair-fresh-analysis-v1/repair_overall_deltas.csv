@@ -1,0 +1,5 @@
+reference_for_gate,monitor,reference,event_auprc_delta,ci_low,ci_high,bootstrap_draws
+external-only,combined-benign-tail,external-only,0.3510523546562111,0.20975071046284455,0.4926722006035518,2000
+external-only,combined-original,external-only,0.35183109656585876,0.2187777877876925,0.4952772673781743,2000
+combined-original,combined-benign-tail,combined-original,0.0022195724135698532,0.0,0.006626467728094176,2000
+combined-original,external-only,combined-original,-0.35183109656585876,-0.49527726737817435,-0.2187777877876925,2000

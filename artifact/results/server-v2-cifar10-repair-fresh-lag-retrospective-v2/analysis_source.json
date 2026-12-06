@@ -1,0 +1,15 @@
+{
+  "config": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/configs/server_v2_cifar10_repair_fresh.yaml",
+  "config_sha256": "29a127832de3a7b9f56e25e14cf19f727b1ee1c5808ae59db2645084175d5ea6",
+  "canonical_config_hash": "708fc39f051ebabd720cad4f9255ea36c45fd9cb4b4329f91ec38dd8aadee867",
+  "development_traces": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-repair-fresh-20260904/all_traces.csv",
+  "development_trace_sha256": "65931201d937f2e2eb846980d6aa0ee659e7bc4b5e82abe75f62ae234c2251d7",
+  "evaluation_traces": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-repair-fresh-20260904/all_traces.csv",
+  "evaluation_trace_sha256": "65931201d937f2e2eb846980d6aa0ee659e7bc4b5e82abe75f62ae234c2251d7",
+  "executed_analysis_sha256": "52e83c88287a2a6808364fcb71a81e8f5cb2075338e8d7ec2b03ea2ea966c765",
+  "executed_repair_module_sha256": "a43a834965863fd0eae7e79b19deb603f52023cac6154b8773f1c100f6fbb9de",
+  "evidence_status": "retrospective-diagnostic",
+  "executed_lag_analysis_sha256": "d7fc9d470e12158eb42157e6cd709ae96fd70bd770b5300b8eb1b870b963846e",
+  "executed_base_analysis_sha256": "52e83c88287a2a6808364fcb71a81e8f5cb2075338e8d7ec2b03ea2ea966c765",
+  "repair_variant": "R1d-lag-aware-causal-corroboration"
+}

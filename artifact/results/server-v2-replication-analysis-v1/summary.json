@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "studies": [
+    "cifar10",
+    "cifar100"
+  ],
+  "pooled_events": 560,
+  "cross_dataset_directions": 2
+}

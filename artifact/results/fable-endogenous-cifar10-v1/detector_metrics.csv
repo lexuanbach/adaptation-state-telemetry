@@ -1,0 +1,5 @@
+monitor,event_auprc,event_auroc,chance_auprc,events,positive_events
+combined-full,0.9999999999999998,1.0,0.5,48,24
+external-only,1.0,1.0,0.5,48,24
+internal-only,0.9999999999999998,1.0,0.5,48,24
+source-anchor-internal,0.6911852759519609,0.7864583333333334,0.5,48,24

@@ -1,0 +1,9 @@
+{
+  "core_sha256": "363700b5bd50479d75de86ceaba9287666c446001e9333d529c4a3a4252a7c60",
+  "config_file_sha256": "30d249aa9a78f6c82b79baf9265d08c5570a8831b4d0e3bd5e64b2611eac4a86",
+  "canonical_config_hash": "c52b738f3ff5c0b04f70b94376a8fad4e6dfe6e7ed6ad55e0f3cc22ca1b402cb",
+  "reused_source_checkpoint": {
+    "path": "results/server-v2-cifar100-20260904/source_model.pt",
+    "sha256": "61831d7eceb6cbd9cf4287d018ff9f18fb19603df965a8b976a13dbf8b1901d7"
+  }
+}

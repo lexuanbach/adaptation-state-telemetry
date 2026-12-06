@@ -1,0 +1,38 @@
+{
+  "method": "externally corroborated persistent benign-tail fusion",
+  "features": [
+    "update_ratio",
+    "gradient_norm",
+    "weight_norm",
+    "representation_drift",
+    "activation_participation_ratio",
+    "optimizer_state_norm"
+  ],
+  "benign_reference_rows": 3600,
+  "empirical_cdf_tail_threshold": 0.9997222222222222,
+  "causal_consecutive_observations": 2,
+  "corroboration": "geometric mean of benign-tail alarm and external risk",
+  "outcome_tuned_hyperparameters": 0,
+  "evidence_status": "retrospective-diagnostic",
+  "development_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "evaluation_seeds": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "fusion": "maximum(supervised combined probability, geometric mean of persistent benign-tail alarm and external risk)",
+  "selection_rule": "fixed from benign development sample count"
+}

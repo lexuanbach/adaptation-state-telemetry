@@ -1,0 +1,25 @@
+name: digits-smoke
+dataset: digits
+data_dir: data
+device: auto
+seed: 731
+train_epochs: 8
+train_batch_size: 128
+batch_size: 64
+learning_rate: 0.001
+adapt_learning_rate: 0.003
+stream_batches: 24
+fault_batch: 10
+incident_delay: 2
+drop_margin: 0.18
+future_horizon: 3
+calibration_batches: 6
+reset_period: 8
+guard_threshold: 5.0
+seeds: [0, 1, 2, 3, 4]
+development_seeds: [0, 1, 2]
+test_seeds: [3, 4]
+methods: [source, tent, rdumb, guarded]
+scenarios: [benign_abrupt, benign_gradual, benign_recurring, lr_spike, state_corruption, contamination, collapse_push]
+cifar_train_limit: 12000
+cifar_test_limit: 6000

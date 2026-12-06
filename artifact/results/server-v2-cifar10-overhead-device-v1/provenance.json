@@ -1,0 +1,16 @@
+{
+  "benchmark_script_sha256": "6100bd62bed3e156d41955ddde87e0fce1700fc817e8dc80970e2a8735391c27",
+  "executed_benchmark_sha256": "6100bd62bed3e156d41955ddde87e0fce1700fc817e8dc80970e2a8735391c27",
+  "core_sha256": "b99b27ee94da7d117f656619e61f0d6b2c68ee378c6c874f782f416a738ab8ac",
+  "config_path": "/home/bach/neuralops-p12/configs/server_v2_cifar10.yaml",
+  "config_file_sha256": "ca7928de2857f298e74567fad22c0e53e0be9c6e4b93f2b56547b782ad9317aa",
+  "canonical_config_hash": "68e27eedc42a28494e20234e50a1e96a502b36ff7834b660512010895cd0afb6",
+  "checkpoint_path": "/home/bach/neuralops-p12/results/server-v2-cifar10-20260904/source_model.pt",
+  "checkpoint_sha256": "3a6a0860a979861052e8c8034394b09ec2a855ef9c153acd03eb67537268fadc",
+  "python": "3.12.3",
+  "torch": "2.12.0+cu130",
+  "device_type": "cuda",
+  "device_name": "NVIDIA GB10",
+  "executed_device_benchmark_sha256": "cfc4a81e3d1ee321fe953e76af8d36a8ae6fb4596b91b2abdb4dd2f8009f3b85",
+  "overhead_repair_variant": "R2b-device-resident-telemetry"
+}

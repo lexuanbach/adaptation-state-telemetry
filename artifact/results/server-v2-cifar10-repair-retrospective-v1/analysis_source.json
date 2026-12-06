@@ -1,0 +1,10 @@
+{
+  "config": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/configs/server_v2_cifar10.yaml",
+  "config_sha256": "ca7928de2857f298e74567fad22c0e53e0be9c6e4b93f2b56547b782ad9317aa",
+  "canonical_config_hash": "68e27eedc42a28494e20234e50a1e96a502b36ff7834b660512010895cd0afb6",
+  "development_traces": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904/all_traces.csv",
+  "development_trace_sha256": "8064f5067e7deeb09327fb031d89183e14c0dafc955cf9ff14c26935b3be81e8",
+  "evaluation_traces": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P12-Neural-Dynamics-Observability/artifact/results/server-v2-cifar10-20260904/all_traces.csv",
+  "evaluation_trace_sha256": "8064f5067e7deeb09327fb031d89183e14c0dafc955cf9ff14c26935b3be81e8",
+  "evidence_status": "retrospective-diagnostic"
+}
