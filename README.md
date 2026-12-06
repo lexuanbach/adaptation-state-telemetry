@@ -13,3 +13,7 @@ Source recovery revision: `ed1432c5947f4d38eb457edf9eb1edbe4986f954`. Journal pr
 Dataset caches, pretrained/model checkpoint files, external repository checkouts and Python caches are excluded. Original datasets must be obtained under their original terms. Full model replication requires regeneration using the documented commands. Saved trace analyses use the included outputs. The source license is retained in [LICENSE](artifact/LICENSE); it does not relicense third-party datasets, models, papers or external code.
 
 This repository records research materials, not an editorial acceptance or publication decision. The original module and analysis-directory names are retained for provenance, including earlier negative results.
+
+## Historical source versions
+
+See [source provenance notes](PROVENANCE_NOTES.md) before reproducing old runs. Two entries in the older source manifest refer to prior source versions; the release distribution manifest matches the recovered files.
